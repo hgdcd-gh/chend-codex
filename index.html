@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>用户登录</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="login-page">
+      <section class="login-card" aria-labelledby="login-title">
+        <div class="login-header">
+          <p class="eyebrow">欢迎回来</p>
+          <h1 id="login-title">账号登录</h1>
+          <p class="subtitle">请输入用户名和密码以继续访问系统。</p>
+        </div>
+
+        <form class="login-form" action="#" method="post">
+          <label for="username">用户名</label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            placeholder="请输入用户名"
+            autocomplete="username"
+            required
+          />
+
+          <label for="password">密码</label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            placeholder="请输入密码"
+            autocomplete="current-password"
+            required
+          />
+
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox" name="remember" />
+              <span>记住我</span>
+            </label>
+            <a href="#">忘记密码？</a>
+          </div>
+
+          <button type="submit">登录</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
